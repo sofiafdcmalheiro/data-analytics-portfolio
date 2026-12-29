@@ -36,4 +36,4 @@ A collection of three practical **PostgreSQL** business case studies completed o
 
 ## Documentation
 
-- [`Relatorio_Projetos_SQL_DataCamp.docx`](./Relatorio_Projetos_SQL_DataCamp.docx) — Consolidated Executive & Technical Report covering all 3 PostgreSQL projects (PT)
+- [`Relatorio_Projetos_SQL_DataCamp.pdf`](./Relatorio_Projetos_SQL_DataCamp.pdf) — Consolidated Executive & Technical Report covering all 3 PostgreSQL projects (PT)

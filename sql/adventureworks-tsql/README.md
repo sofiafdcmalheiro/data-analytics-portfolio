@@ -37,4 +37,4 @@ An end-to-end **Microsoft SQL Server (T-SQL)** data engineering and analytics pr
 | [`part 3.sql`](./part%203.sql) | Part 3 — Analysis | Multi-year (2012–2014) CTE & conditional pivot analysis detecting consecutive revenue-declining products |
 | [`vw_SalesSummary - ultimo.sql`](./vw_SalesSummary%20-%20ultimo.sql) | Validation | Final verification query for `dbo.vw_SalesSummary` |
 | [`vw_SQLsql.sql`](./vw_SQLsql.sql) | Validation | Quality-control sampling (`TOP 100`) on `Sales.vw_SalesSummary` |
-| [`Relatorio_Projeto_SQL_AdventureWorks.docx`](./Relatorio_Projeto_SQL_AdventureWorks.docx) | Documentation | Full Executive & Technical Report (PT) |
+| [`Relatorio_Projeto_SQL_AdventureWorks.pdf`](./Relatorio_Projeto_SQL_AdventureWorks.pdf) | Documentation | Full Executive & Technical Report (PT) |
