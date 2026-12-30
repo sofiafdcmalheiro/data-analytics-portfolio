@@ -27,6 +27,5 @@ An exploratory data analysis (EDA) project built in **Python (Pandas & Matplotli
 
 - [`Investigating_Netflix_Movies.ipynb`](./Investigating_Netflix_Movies.ipynb) — Jupyter Notebook with complete Python code and outputs
 - [`netflix_data.csv`](./netflix_data.csv) — Netflix catalog dataset (4,812 rows × 11 columns)
-- [`redpopcorn.jpg`](./redpopcorn.jpg) — Visual header asset used in the notebook
 - [`Certificado_Investigating_Netflix_Movies.pdf`](./Certificado_Investigating_Netflix_Movies.pdf) — DataCamp project completion certificate
 - [`Relatorio_Projeto_Python_Netflix_DataCamp.pdf`](./Relatorio_Projeto_Python_Netflix_DataCamp.pdf) — Project Report (PT)
