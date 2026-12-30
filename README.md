@@ -17,7 +17,7 @@ Welcome to my Data Analytics portfolio. This repository showcases hands-on proje
 
 ## Core Skills Demonstrated
 
-- **Business Intelligence & Visualization:** Microsoft Power BI, Star/Snowflake Schema modeling, Power Query (ETL), DAX measures & calculated columns, AI Visuals (*Decomposition Tree* & *Key Influencers*).
+- **Business Intelligence & Visualization:** Microsoft Power BI, Star/Snowflake Schema modeling, Power Query (ETL), DAX measures & calculated columns, AI Visuals (*Decomposition Tree*).
 - **SQL & Data Engineering:** Microsoft SQL Server (T-SQL) and PostgreSQL — data quality auditing, schema optimization, analytical views, CTEs, window functions (`ROW_NUMBER()`), and conditional pivoting.
 - **Python for Data Analysis:** Pandas, Matplotlib, Jupyter Notebooks, boolean filtering, descriptive statistics, and exploratory data analysis (EDA).
 - **Stakeholder Communication:** Executive and technical documentation translating raw data into clear business recommendations.

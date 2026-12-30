@@ -39,12 +39,12 @@ An interactive **Microsoft Power BI** solution analyzing the financial and opera
   2. **Patients Overview** — Demographic cost segmentation by gender and calculated patient age.
   3. **Payers Overview** — Payer coverage breakdown, county-level geographic map, and cost vs. age scatter plot.
   4. **Procedures Base Cost** — Hierarchical time-series analysis (Year/Quarter/Month/Day) with interactive year slicer.
-  5. **Key Influencers** — Root-cause cost diagnostics using Power BI AI Visuals (*Decomposition Tree* & *Key Influencers*).
+  5. **Key Influencers** — Root-cause cost diagnostics using Power BI AI Visual (*Decomposition Tree*) and Average Base Cost by Encounter Class analysis.
 
 ---
 
 ## Files Included
 
-- [`Sofia Malheiro.pbix`](./Sofia%20Malheiro.pbix) — Complete Power BI Desktop report (data model, DAX, and 5 interactive pages)
+- [`MGH_Healthcare_Cost_Analysis.pbix`](./MGH_Healthcare_Cost_Analysis.pbix) — Complete Power BI Desktop report (data model, DAX, and 5 interactive pages)
 - [`Relatorio_Executivo_Massachusetts_General_Hospital.pdf`](./Relatorio_Executivo_Massachusetts_General_Hospital.pdf) — Executive Business Intelligence Report (PT)
 - [`Relatorio_Tecnico_PowerBI_Massachusetts_General_Hospital.pdf`](./Relatorio_Tecnico_PowerBI_Massachusetts_General_Hospital.pdf) — Technical Documentation: Data Model, DAX & Visuals (PT)
