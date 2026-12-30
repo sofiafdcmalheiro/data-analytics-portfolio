@@ -47,4 +47,3 @@ An interactive **Microsoft Power BI** solution analyzing the financial and opera
 
 - [`MGH_Healthcare_Cost_Analysis.pbix`](./MGH_Healthcare_Cost_Analysis.pbix) — Complete Power BI Desktop report (data model, DAX, and 5 interactive pages)
 - [`Relatorio_Executivo_Massachusetts_General_Hospital.pdf`](./Relatorio_Executivo_Massachusetts_General_Hospital.pdf) — Executive Business Intelligence Report (PT)
-- [`Relatorio_Tecnico_PowerBI_Massachusetts_General_Hospital.pdf`](./Relatorio_Tecnico_PowerBI_Massachusetts_General_Hospital.pdf) — Technical Documentation: Data Model, DAX & Visuals (PT)

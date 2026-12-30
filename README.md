@@ -29,7 +29,7 @@ Welcome to my Data Analytics portfolio. This repository showcases hands-on proje
 ```text
 data-analytics-portfolio/
 ├── power-bi/
-│   └── massachusetts-general-hospital/   # .pbix dashboard + executive & technical reports
+│   └── massachusetts-general-hospital/   # .pbix dashboard + executive report
 ├── sql/
 │   ├── adventureworks-tsql/              # 10 T-SQL scripts (audit, views, revenue trends) + report
 │   └── datacamp-postgresql/              # 3 PostgreSQL analytical case studies + report
