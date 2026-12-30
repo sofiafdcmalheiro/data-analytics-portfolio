@@ -2,7 +2,7 @@
 
 An interactive **Microsoft Power BI** solution analyzing the financial and operational performance of **Massachusetts General Hospital (MGH)** from **2011 to 2022**, covering hospital encounters, insurance coverage rates, patient demographics, and clinical procedure costs.
 
-> **[View Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNmRiZGNlZGItMTE4OC00OTk0LTk1YjEtYzBjMjkyMjViY2JlIiwidCI6ImQ1MWRlNTk2LTQ1YTAtNGFhNS1hMGQ4LTQ3ZDFjOTU4YWEzMiIsImMiOjh9)**
+> **[View Live Interactive Power BI Dashboard](https://app.powerbi.com/view?r=eyJrIjoiOTQ5NjRhNDctMGZiZS00OGZlLWFiMzctYzM2ZjdjNzgzY2U1IiwidCI6ImQ1MWRlNTk2LTQ1YTAtNGFhNS1hMGQ4LTQ3ZDFjOTU4YWEzMiIsImMiOjh9)**
 
 ---
 
